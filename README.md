@@ -1,7 +1,7 @@
-Name: Sreejan Cheela
+Name: Sreejan Cheela,
 Roll Number: 260150020
 
-OVERVIEW:
+**OVERVIEW:**
 This project predicts the Elo ratings of white and black in a chess game based on their moves and details.
 - Features: game length, time control, opening, castling, captures, checks, piece usage, and the move number of each player's first queen move.
 - Model: XGBoost, trained separately for White and Black with 5-fold cross-validation and MAE as the objective. Test predictions are the average of the 5 fold models.
